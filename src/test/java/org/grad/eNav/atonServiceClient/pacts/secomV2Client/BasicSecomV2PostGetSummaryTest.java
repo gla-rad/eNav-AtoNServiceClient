@@ -262,7 +262,7 @@ public class BasicSecomV2PostGetSummaryTest {
         // Create the envelope get summary filter object
         EnvelopeGetSummaryFilterObject envelopeGetSummaryFilterObject = new EnvelopeGetSummaryFilterObject();
         envelopeGetSummaryFilterObject.setDataProductType(SECOM_DataProductType.S421);
-        envelopeGetSummaryFilterObject.setPage(0);
+        envelopeGetSummaryFilterObject.setPage(-1);
         envelopeGetSummaryFilterObject.setEnvelopeSignatureCertificate(new String[]{"ZGlnaXRhbFNpZ25hdHVyZQ=="});
         envelopeGetSummaryFilterObject.setEnvelopeRootCertificateThumbprint("714fead3e2e4f0a01051bc4e26c30a306c456ef1");
         envelopeGetSummaryFilterObject.setEnvelopeSignatureTime(Instant.now().truncatedTo(ChronoUnit.SECONDS));

@@ -145,7 +145,7 @@ class S125ServiceClientSecomV2GetTest {
                                 .withRequest(requestBuilder -> requestBuilder
                                         .path("/v2/object")
                                         .method("GET")
-                                        .queryParameters(this.updateMapValue(this.queryParamsMap, "page", "0")))
+                                        .queryParameters(this.updateMapValue(this.queryParamsMap, "page", "-1")))
                                 .willRespondWith(responseBuilder -> responseBuilder
                                         .status(400)
                                         .body(SecomV2PactDslDefinitions.getResponseErrorDsl))
@@ -334,7 +334,7 @@ class S125ServiceClientSecomV2GetTest {
     @PactTestFor(pactMethods = "createGetPactWithParamsPageNumberInvalid")
     void testGetWithParamsPageNumberInvalid(MockServer mockServer) throws IOException, URISyntaxException {
         // Update the query params
-        final Map<String, String> queryParams = this.updateMapValue(this.queryParamsMap, "page", "0");
+        final Map<String, String> queryParams = this.updateMapValue(this.queryParamsMap, "page", "-1");
         // Perform the SECOM request
         Response response = Request.get(
                         new URIBuilder(mockServer.getUrl() + "/v2/object")

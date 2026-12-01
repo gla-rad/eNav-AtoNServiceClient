@@ -264,7 +264,7 @@ class S125ServiceClientSecomV2PostGetTest {
         // Create the envelope
         EnvelopeGetFilterObject envelopeGetFilterObject = new EnvelopeGetFilterObject();
         envelopeGetFilterObject.setDataProductType(SECOM_DataProductType.S125);
-        envelopeGetFilterObject.setPage(0);
+        envelopeGetFilterObject.setPage(-1);
         envelopeGetFilterObject.setEnvelopeSignatureCertificate(new String[] {"ZGlnaXRhbFNpZ25hdHVyZQ=="});
         envelopeGetFilterObject.setEnvelopeRootCertificateThumbprint("714fead3e2e4f0a01051bc4e26c30a306c456ef1");
         envelopeGetFilterObject.setEnvelopeSignatureTime(Instant.now().truncatedTo(ChronoUnit.SECONDS));
